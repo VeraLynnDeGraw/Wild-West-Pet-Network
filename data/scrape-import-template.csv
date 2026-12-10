@@ -1,0 +1,3 @@
+id,name,type,state,city,address,phone,website,source,sourceUrl,services,deal,acres,price
+wy1,St Francis Animal Shelter,org,WY,Buffalo,"109 Flatiron, Buffalo WY 82834",307-684-1738,https://bighornweb.com/stfrancis/,bighornweb.com/stfrancis,https://bighornweb.com/stfrancis/,"Adoption, no-kill verified, cats & dogs",,,
+wy2,Casper Humane Society,org,WY,Casper,"849 E E St, Casper WY 82601",307-265-5439,https://casperhumanesociety.org,casperhumanesociety.org,https://casperhumanesociety.org,"500 adoptions/yr, private no-kill",,,

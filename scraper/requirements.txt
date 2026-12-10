@@ -1,0 +1,4 @@
+# Optional — the scraper works with the Python standard library alone.
+# Install these for nicer fetching and full CSS-selector parsing.
+requests
+beautifulsoup4

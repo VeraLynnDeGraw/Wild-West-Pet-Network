@@ -1,0 +1,90 @@
+{
+  "notes": [
+    "Wild West Pet Network \u2014 example scrape config.",
+    "Each site is a public page that lists pet resources. Add your own by",
+    "copying one entry and changing start_url, state, and the selectors.",
+    "NEVER add Facebook, Instagram, or any login-walled page here \u2014 the",
+    "scraper refuses those on purpose. Facebook offers go in by hand",
+    "through the Scrape Importer.",
+    "Selectors use simple CSS: tag, .class, #id, tag.class, 'a b' for",
+    "descendants, and @attr for an attribute (e.g. 'h3 a@href').",
+    "A field value can also be 'literal:Some Name' (fixed text) or",
+    "'regex:phone' (first US phone number in the card/page text).",
+    "kind is 'listing' (repeated cards on the page) or 'single' (the",
+    "whole page is one organization).",
+    "A fourth example, Humane Colorado in Denver, is a shelter that is",
+    "NOT in the directory yet \u2014 it shows what a genuinely new find looks like."
+  ],
+  "sites": [
+    {
+      "card_selector": ".gb-query-loop-item.tribe_events",
+      "city_from_name_split": " \u2013 ",
+      "delay_seconds": 3,
+      "enabled": true,
+      "fields": {
+        "name": "h3 a",
+        "services": ".gbp-card__text",
+        "website": "h3 a@href"
+      },
+      "kind": "listing",
+      "max_pages": 1,
+      "name": "Colorado Pet Pantry \u2014 pet food bank events (homepage)",
+      "source": "coloradopetpantry.org",
+      "start_url": "https://coloradopetpantry.org",
+      "state": "CO",
+      "type": "org"
+    },
+    {
+      "delay_seconds": 3,
+      "enabled": true,
+      "fields": {
+        "name": "title",
+        "phone": "regex:phone",
+        "services": "meta[name=description]@content",
+        "website": "literal:https://heartofthevalleyshelter.org"
+      },
+      "kind": "single",
+      "max_pages": 1,
+      "name": "Heart of the Valley Animal Shelter \u2014 Bozeman, MT",
+      "name_strip_after": " - ",
+      "source": "heartofthevalleyshelter.org",
+      "start_url": "https://heartofthevalleyshelter.org",
+      "state": "MT",
+      "type": "org"
+    },
+    {
+      "delay_seconds": 3,
+      "enabled": true,
+      "fields": {
+        "name": "literal:AniMeals",
+        "phone": "regex:phone",
+        "services": "meta[name=description]@content",
+        "website": "literal:https://animeals.com"
+      },
+      "kind": "single",
+      "max_pages": 1,
+      "name": "AniMeals \u2014 Missoula, MT",
+      "source": "animeals.com",
+      "start_url": "https://animeals.com",
+      "state": "MT",
+      "type": "org"
+    },
+    {
+      "delay_seconds": 3,
+      "enabled": true,
+      "fields": {
+        "name": "literal:Humane Colorado",
+        "phone": "regex:phone",
+        "services": "meta[name=description]@content",
+        "website": "literal:https://www.ddfl.org"
+      },
+      "kind": "single",
+      "max_pages": 1,
+      "name": "Humane Colorado (formerly Dumb Friends League) \u2014 Denver, CO",
+      "source": "ddfl.org",
+      "start_url": "https://www.ddfl.org",
+      "state": "CO",
+      "type": "org"
+    }
+  ]
+}
