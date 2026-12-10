@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "wildwestpetnetwork-45ebe"
-  }
+    "default": "wildwestpetnetwork-45ebe",
+    "wildwestpetnetwork": "wildwestpetnetwork-45ebe"
+  },
+  "targets": {},
+  "etags": {}
 }
